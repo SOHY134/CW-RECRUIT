@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-07",
+  "summary": "최소 표시 기준을 충족할 실제 URL 정보가 부족해 기존 대시보드 데이터를 유지했습니다.",
+  "contact_targets": [
+    "메타"
+  ],
+  "items": [
+    {
+      "id": "20261206-75f5516862",
+      "date": "2026-12-06",
+      "collected_date": "2026-12-07",
+      "time": "21:04",
+      "cat": "outflow",
+      "priority": true,
+      "urgency": "high",
+      "company": "메타",
+      "signal": "인재 유출 가능성 · 인력 감축",
+      "level": "B",
+      "title": "메타 인력 조정 - 핵심 인재 이동 가능성 확대",
+      "body": "메타에서 인력 조정 신호가 확인됐습니다. 해당 이슈는 재직자의 이직 탐색과 핵심 직군 이동 가능성으로 직접 이어질 수 있습니다. 원문 이슈: 메타 인력 조정.",
+      "insight": "메타의 인력 조정은 개발, PM, 운영, 영업 등 핵심 실무자의 시장 유입 가능성을 높입니다. 유사 업권 후보자 풀을 빠르게 갱신하세요.",
+      "action": "메타 재직자와 최근 퇴직자를 직군별로 매핑하고, 리멤버·LinkedIn에서 핵심 실무자 중심으로 24~48시간 내 접촉 우선순위를 정하세요.",
+      "contact_strategy": "메타 재직자와 최근 퇴직자를 직군별로 매핑하고, 리멤버·LinkedIn에서 핵심 실무자 중심으로 24~48시간 내 접촉 우선순위를 정하세요.",
+      "subcategory": "인재 유출",
+      "tags": [
+        "인재 유출",
+        "인력 감축",
+        "score:128"
+      ],
+      "sources": [
+        {
+          "name": "네이버뉴스",
+          "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567429",
+          "level": "B",
+          "verified": true,
+          "verify_note": "HTTP 200",
+          "http_status": 200,
+          "original_url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567429"
+        }
+      ],
+      "raw_title": "[대구논단] 기계에는 지갑이 없다: AI 시대, 헨리 포드 '일당 2배' 교훈..."
+    },
+    {
+      "id": "20261203-e3a2e9cdfe",
+      "date": "2026-12-03",
+      "collected_date": "2026-12-07",
+      "time": "11:02",
+      "cat": "leader",
+      "priority": false,
+      "urgency": "low",
+      "company": "카카오엔터",
+      "signal": "리더 이동 신호 · 사임",
+      "level": "B",
+      "title": "카카오엔터 리더십 변화 - 후속 조직개편과 직속 조직 이동 주시",
+      "body": "카카오엔터의 대표·임원급 리더십 변화가 확인됐습니다. 리더 이동은 후속 조직개편과 직속 조직의 연쇄 이동 가능성으로 이어질 수 있습니다. 원문 이슈: 카카오엔터 리더십 변화.",
+      "insight": "카카오엔터 리더십 변화는 팀 방향성, 의사결정 구조, 핵심 인재 유지에 영향을 줄 수 있습니다. 해당 리더 직속 조직을 별도로 추적하세요.",
+      "action": "카카오엔터의 리더 직속 조직, 전 소속 팀, 후임 체계 변화를 확인하고 핵심 실무 리더의 이동 가능성을 후보자 맵에 반영하세요.",
+      "contact_strategy": "카카오엔터의 리더 직속 조직, 전 소속 팀, 후임 체계 변화를 확인하고 핵심 실무 리더의 이동 가능성을 후보자 맵에 반영하세요.",
+      "subcategory": "리더 이탈",
+      "tags": [
+        "리더 이탈",
+        "사임",
+        "score:92"
+      ],
+      "sources": [
+        {
+          "name": "네이버뉴스",
+          "url": "https://news.mtn.co.kr/article/2026120217364172125",
+          "level": "B",
+          "verified": true,
+          "verify_note": "HTTP 200",
+          "http_status": 200,
+          "original_url": "https://news.mtn.co.kr/article/2026120217364172125"
+        }
+      ],
+      "raw_title": "사법 리스크 해소에도 장윤중 공백...카카오엔터 미래는 [엔터코노미]"
+    },
+    {
+      "id": "20261201-a0aa7fb4ae",
+      "date": "2026-12-01",
+      "collected_date": "2026-12-07",
+      "time": "15:37",
+      "cat": "hiring",
+      "priority": false,
+      "urgency": "mid",
+      "company": "무신사",
+      "signal": "공격적 채용 신호 · 인재 채용",
+      "level": "B",
+      "title": "무신사 채용 확대 - 동일 직군 후보자 확보 경쟁 심화",
+      "body": "무신사의 채용 확대 움직임이 확인됐습니다. 이는 동일 직군 후보자 풀에서 제안 경쟁과 응답 속도 경쟁이 커질 수 있음을 뜻합니다. 원문 이슈: 무신사 채용 확대.",
+      "insight": "무신사의 공격적 채용은 후보자의 기대 보상과 선택지를 넓힐 수 있습니다. 우리 채용 포지션과 겹치는 직군을 먼저 확인하세요.",
+      "action": "무신사 채용 직군과 우리 포지션의 겹침을 확인하고, JD·보상·제안 메시지·컨택 속도를 경쟁 기준으로 재점검하세요.",
+      "contact_strategy": "무신사 채용 직군과 우리 포지션의 겹침을 확인하고, JD·보상·제안 메시지·컨택 속도를 경쟁 기준으로 재점검하세요.",
+      "subcategory": "채용 확대",
+      "tags": [
+        "채용 확대",
+        "인재 채용",
+        "score:70"
+      ],
+      "sources": [
+        {
+          "name": "네이버뉴스",
+          "url": "https://www.topdaily.kr/articles/113233",
+          "level": "B",
+          "verified": true,
+          "verify_note": "HTTP 200",
+          "http_status": 200,
+          "original_url": "https://www.topdaily.kr/articles/113233"
+        }
+      ],
+      "raw_title": "사업 확장 발맞춰 인재 채용 ↑…신규 채용 과반, 34세 이하"
+    },
+    {
+      "id": "20261201-3997e7f3d5",
+      "date": "2026-12-01",
+      "collected_date": "2026-12-07",
+      "time": "18:10",
+      "cat": "hr",
+      "priority": false,
+      "urgency": "high",
+      "company": "시장 동향",
+      "signal": "HR/노무 변화 · 근로기준법 개정",
+      "level": "B",
+      "title": "HR 제도 변화 - 근로조건 커뮤니케이션 업데이트 필요",
+      "body": "HR·노무 제도 변화가 확인됐습니다. 이 이슈는 채용 운영 전반보다 후보자에게 안내할 근로조건과 내부 제도 설명의 정확성에 직접 영향을 줍니다. 원문 이슈: HR 제도 변화.",
+      "insight": "제도 변화는 후보자가 근무조건을 판단하는 기준에 영향을 줄 수 있습니다. 채용 공고, 오퍼 안내, 후보자 FAQ의 표현을 점검하세요.",
+      "action": "변경된 제도 내용을 채용 공고와 오퍼 커뮤니케이션에 반영하고, 후보자 문의가 예상되는 항목을 FAQ로 정리하세요.",
+      "contact_strategy": "변경된 제도 내용을 채용 공고와 오퍼 커뮤니케이션에 반영하고, 후보자 문의가 예상되는 항목을 FAQ로 정리하세요.",
+      "subcategory": "제도 변화",
+      "tags": [
+        "HR NEWS",
+        "제도 변화",
+        "근로기준법 개정",
+        "score:63"
+      ],
+      "sources": [
+        {
+          "name": "네이버뉴스",
+          "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131287",
+          "level": "B",
+          "verified": true,
+          "verify_note": "HTTP 200",
+          "http_status": 200,
+          "original_url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131287"
+        }
+      ],
+      "raw_title": "노사 반발에 난항 겪는 '일하는 사람법'…연내 제정 목표 달성할까"
+    }
+  ]
+}
