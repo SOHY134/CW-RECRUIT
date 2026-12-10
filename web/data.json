@@ -1,5 +1,191 @@
 [
   {
+    "date": "2026-12-10",
+    "summary": "최근 7일 이내 실제 URL이 확인된 채용시장 신호 5건을 수집했습니다.",
+    "contact_targets": [
+      "홍석현",
+      "메타"
+    ],
+    "items": [
+      {
+        "id": "20261209-2b152b2d2d",
+        "date": "2026-12-09",
+        "collected_date": "2026-12-10",
+        "time": "12:12",
+        "cat": "outflow",
+        "priority": true,
+        "urgency": "high",
+        "company": "홍석현",
+        "signal": "인재 유출 가능성 · 회생절차",
+        "level": "B",
+        "title": "홍석현 경영 리스크 - 조직 안정성 저하와 인재 이탈 가능성 점검",
+        "body": "홍석현의 경영 리스크가 확인됐습니다. 재무·사업 안정성 저하는 핵심 인재의 이탈 검토와 조직 불안정으로 이어질 수 있습니다. 원문 이슈: 홍석현 경영 리스크.",
+        "insight": "홍석현의 경영 리스크는 단기적으로 핵심 인재의 외부 기회 탐색을 자극할 수 있습니다. 직군별 시장 유입 가능성을 선제적으로 확인하세요.",
+        "action": "홍석현의 개발, 커머스 운영, 영업, 재무·전략 직군을 우선 분류하고 이직 의향이 생길 가능성이 높은 후보자를 추적하세요.",
+        "contact_strategy": "홍석현의 개발, 커머스 운영, 영업, 재무·전략 직군을 우선 분류하고 이직 의향이 생길 가능성이 높은 후보자를 추적하세요.",
+        "subcategory": "인재 유출",
+        "tags": [
+          "인재 유출",
+          "회생절차",
+          "score:128"
+        ],
+        "sources": [
+          {
+            "name": "네이버뉴스",
+            "url": "http://www.breaknews.com/1258085",
+            "level": "B",
+            "verified": true,
+            "verify_note": "HTTP 200",
+            "http_status": 200,
+            "original_url": "http://www.breaknews.com/1258085"
+          }
+        ],
+        "raw_title": "킹메이커-대선후보로의 화려한 부활 점쳐진다!"
+      },
+      {
+        "id": "20261206-75f5516862",
+        "date": "2026-12-06",
+        "collected_date": "2026-12-10",
+        "time": "21:04",
+        "cat": "outflow",
+        "priority": true,
+        "urgency": "high",
+        "company": "메타",
+        "signal": "인재 유출 가능성 · 인력 감축",
+        "level": "B",
+        "title": "메타 인력 조정 - 핵심 인재 이동 가능성 확대",
+        "body": "메타에서 인력 조정 신호가 확인됐습니다. 해당 이슈는 재직자의 이직 탐색과 핵심 직군 이동 가능성으로 직접 이어질 수 있습니다. 원문 이슈: 메타 인력 조정.",
+        "insight": "메타의 인력 조정은 개발, PM, 운영, 영업 등 핵심 실무자의 시장 유입 가능성을 높입니다. 유사 업권 후보자 풀을 빠르게 갱신하세요.",
+        "action": "메타 재직자와 최근 퇴직자를 직군별로 매핑하고, 리멤버·LinkedIn에서 핵심 실무자 중심으로 24~48시간 내 접촉 우선순위를 정하세요.",
+        "contact_strategy": "메타 재직자와 최근 퇴직자를 직군별로 매핑하고, 리멤버·LinkedIn에서 핵심 실무자 중심으로 24~48시간 내 접촉 우선순위를 정하세요.",
+        "subcategory": "인재 유출",
+        "tags": [
+          "인재 유출",
+          "인력 감축",
+          "score:118"
+        ],
+        "sources": [
+          {
+            "name": "네이버뉴스",
+            "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567429",
+            "level": "B",
+            "verified": true,
+            "verify_note": "HTTP 200",
+            "http_status": 200,
+            "original_url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567429"
+          }
+        ],
+        "raw_title": "[대구논단] 기계에는 지갑이 없다: AI 시대, 헨리 포드 '일당 2배' 교훈..."
+      },
+      {
+        "id": "20261203-e3a2e9cdfe",
+        "date": "2026-12-03",
+        "collected_date": "2026-12-10",
+        "time": "11:02",
+        "cat": "leader",
+        "priority": false,
+        "urgency": "low",
+        "company": "카카오엔터",
+        "signal": "리더 이동 신호 · 사임",
+        "level": "B",
+        "title": "카카오엔터 리더십 변화 - 후속 조직개편과 직속 조직 이동 주시",
+        "body": "카카오엔터의 대표·임원급 리더십 변화가 확인됐습니다. 리더 이동은 후속 조직개편과 직속 조직의 연쇄 이동 가능성으로 이어질 수 있습니다. 원문 이슈: 카카오엔터 리더십 변화.",
+        "insight": "카카오엔터 리더십 변화는 팀 방향성, 의사결정 구조, 핵심 인재 유지에 영향을 줄 수 있습니다. 해당 리더 직속 조직을 별도로 추적하세요.",
+        "action": "카카오엔터의 리더 직속 조직, 전 소속 팀, 후임 체계 변화를 확인하고 핵심 실무 리더의 이동 가능성을 후보자 맵에 반영하세요.",
+        "contact_strategy": "카카오엔터의 리더 직속 조직, 전 소속 팀, 후임 체계 변화를 확인하고 핵심 실무 리더의 이동 가능성을 후보자 맵에 반영하세요.",
+        "subcategory": "리더 이탈",
+        "tags": [
+          "리더 이탈",
+          "사임",
+          "score:92"
+        ],
+        "sources": [
+          {
+            "name": "네이버뉴스",
+            "url": "https://news.mtn.co.kr/article/2026120217364172125",
+            "level": "B",
+            "verified": true,
+            "verify_note": "HTTP 200",
+            "http_status": 200,
+            "original_url": "https://news.mtn.co.kr/article/2026120217364172125"
+          }
+        ],
+        "raw_title": "사법 리스크 해소에도 장윤중 공백...카카오엔터 미래는 [엔터코노미]"
+      },
+      {
+        "id": "20261208-a6bde546d9",
+        "date": "2026-12-08",
+        "collected_date": "2026-12-10",
+        "time": "11:10",
+        "cat": "hiring",
+        "priority": false,
+        "urgency": "mid",
+        "company": "히든스카우트",
+        "signal": "공격적 채용 신호 · AI 인재",
+        "level": "B",
+        "title": "히든스카우트 채용 확대 - 동일 직군 후보자 확보 경쟁 심화",
+        "body": "히든스카우트의 채용 확대 움직임이 확인됐습니다. 이는 동일 직군 후보자 풀에서 제안 경쟁과 응답 속도 경쟁이 커질 수 있음을 뜻합니다. 원문 이슈: 히든스카우트 채용 확대.",
+        "insight": "히든스카우트의 공격적 채용은 후보자의 기대 보상과 선택지를 넓힐 수 있습니다. 우리 채용 포지션과 겹치는 직군을 먼저 확인하세요.",
+        "action": "히든스카우트 채용 직군과 우리 포지션의 겹침을 확인하고, JD·보상·제안 메시지·컨택 속도를 경쟁 기준으로 재점검하세요.",
+        "contact_strategy": "히든스카우트 채용 직군과 우리 포지션의 겹침을 확인하고, JD·보상·제안 메시지·컨택 속도를 경쟁 기준으로 재점검하세요.",
+        "subcategory": "AI 인재 경쟁",
+        "tags": [
+          "채용 확대",
+          "AI 인재 경쟁",
+          "AI 인재",
+          "score:75"
+        ],
+        "sources": [
+          {
+            "name": "네이버뉴스",
+            "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891490",
+            "level": "B",
+            "verified": true,
+            "verify_note": "HTTP 200",
+            "http_status": 200,
+            "original_url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891490"
+          }
+        ],
+        "raw_title": "채용 트렌드 발표"
+      },
+      {
+        "id": "20261208-3afb2157be",
+        "date": "2026-12-08",
+        "collected_date": "2026-12-10",
+        "time": "09:52",
+        "cat": "hr",
+        "priority": false,
+        "urgency": "high",
+        "company": "2027년 달라지는 노동법",
+        "signal": "HR/노무 변화 · 최저임금",
+        "level": "B",
+        "title": "HR 제도 변화 - 근로조건 커뮤니케이션 업데이트 필요",
+        "body": "HR·노무 제도 변화가 확인됐습니다. 이 이슈는 채용 운영 전반보다 후보자에게 안내할 근로조건과 내부 제도 설명의 정확성에 직접 영향을 줍니다. 원문 이슈: HR 제도 변화.",
+        "insight": "제도 변화는 후보자가 근무조건을 판단하는 기준에 영향을 줄 수 있습니다. 채용 공고, 오퍼 안내, 후보자 FAQ의 표현을 점검하세요.",
+        "action": "변경된 제도 내용을 채용 공고와 오퍼 커뮤니케이션에 반영하고, 후보자 문의가 예상되는 항목을 FAQ로 정리하세요.",
+        "contact_strategy": "변경된 제도 내용을 채용 공고와 오퍼 커뮤니케이션에 반영하고, 후보자 문의가 예상되는 항목을 FAQ로 정리하세요.",
+        "subcategory": "HR NEWS",
+        "tags": [
+          "HR NEWS",
+          "최저임금",
+          "score:68"
+        ],
+        "sources": [
+          {
+            "name": "네이버뉴스",
+            "url": "https://www.dailyvet.co.kr/news/cshwork/307246",
+            "level": "B",
+            "verified": true,
+            "verify_note": "HTTP 202",
+            "http_status": 202,
+            "original_url": "https://www.dailyvet.co.kr/news/cshwork/307246"
+          }
+        ],
+        "raw_title": "동물병원이 챙겨야 할 사항"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "summary": "최근 7일 이내 실제 URL이 확인된 채용시장 신호 5건을 수집했습니다.",
     "contact_targets": [
