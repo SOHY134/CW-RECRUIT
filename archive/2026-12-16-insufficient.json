@@ -42,41 +42,6 @@
       "raw_title": "킹메이커-대선후보로의 화려한 부활 점쳐진다!"
     },
     {
-      "id": "20261211-ab871928f3",
-      "date": "2026-12-11",
-      "collected_date": "2026-12-16",
-      "time": "06:56",
-      "cat": "leader",
-      "priority": true,
-      "urgency": "mid",
-      "company": "헬스스트림",
-      "signal": "리더 이동 신호 · CTO",
-      "level": "B",
-      "title": "헬스스트림 리더십 변화 - 후속 조직개편과 직속 조직 이동 주시",
-      "body": "헬스스트림의 대표·임원급 리더십 변화가 확인됐습니다. 리더 이동은 후속 조직개편과 직속 조직의 연쇄 이동 가능성으로 이어질 수 있습니다. 원문 이슈: 헬스스트림 리더십 변화.",
-      "insight": "헬스스트림 리더십 변화는 팀 방향성, 의사결정 구조, 핵심 인재 유지에 영향을 줄 수 있습니다. 해당 리더 직속 조직을 별도로 추적하세요.",
-      "action": "헬스스트림의 리더 직속 조직, 전 소속 팀, 후임 체계 변화를 확인하고 핵심 실무 리더의 이동 가능성을 후보자 맵에 반영하세요.",
-      "contact_strategy": "헬스스트림의 리더 직속 조직, 전 소속 팀, 후임 체계 변화를 확인하고 핵심 실무 리더의 이동 가능성을 후보자 맵에 반영하세요.",
-      "subcategory": "리더 이탈",
-      "tags": [
-        "리더 이탈",
-        "CTO",
-        "score:100"
-      ],
-      "sources": [
-        {
-          "name": "데이터투자",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOaGJibmFhSDdjZW15WXJJc1cxcEI2Q19wazdUdll0V0VtQm11bFFiYkw5WlJXejYtbEdtdE9KZk5ybGNhWFpMNnVKbVRnWU9NdWJVbXBEOTJMOE9zRHZrTlcyRnhWcDF6ZTRTLTZhWUpQUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-          "level": "B",
-          "verified": true,
-          "verify_note": "HTTP 200",
-          "http_status": 200,
-          "original_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOaGJibmFhSDdjZW15WXJJc1cxcEI2Q19wazdUdll0V0VtQm11bFFiYkw5WlJXejYtbEdtdE9KZk5ybGNhWFpMNnVKbVRnWU9NdWJVbXBEOTJMOE9zRHZrTlcyRnhWcDF6ZTRTLTZhWUpQUQ?oc=5"
-        }
-      ],
-      "raw_title": "신임 CTO에 조 크리스토퍼 영입…기술 경영진 개편"
-    },
-    {
       "id": "20261215-f4739ab2de",
       "date": "2026-12-15",
       "collected_date": "2026-12-16",
@@ -112,40 +77,40 @@
       "raw_title": "AI 기술과 산업 현장 잇는 FDE 인재 확보…1차 면접 참여자에 5..."
     },
     {
-      "id": "20261209-211c0fdc80",
-      "date": "2026-12-09",
+      "id": "20261216-carry-3-20261211-ab871928f3",
+      "date": "2026-12-11",
       "collected_date": "2026-12-16",
-      "time": "06:31",
-      "cat": "hr",
-      "priority": false,
-      "urgency": "high",
-      "company": "시장 동향",
-      "signal": "HR/노무 변화 · 근로기준법 개정",
+      "time": "06:56",
+      "cat": "leader",
+      "priority": true,
+      "urgency": "mid",
+      "company": "헬스스트림",
+      "signal": "리더 이동 신호 · CTO",
       "level": "B",
-      "title": "HR 제도 변화 - 근로조건 커뮤니케이션 업데이트 필요",
-      "body": "HR·노무 제도 변화가 확인됐습니다. 이 이슈는 채용 운영 전반보다 후보자에게 안내할 근로조건과 내부 제도 설명의 정확성에 직접 영향을 줍니다. 원문 이슈: HR 제도 변화.",
-      "insight": "제도 변화는 후보자가 근무조건을 판단하는 기준에 영향을 줄 수 있습니다. 채용 공고, 오퍼 안내, 후보자 FAQ의 표현을 점검하세요.",
-      "action": "변경된 제도 내용을 채용 공고와 오퍼 커뮤니케이션에 반영하고, 후보자 문의가 예상되는 항목을 FAQ로 정리하세요.",
-      "contact_strategy": "변경된 제도 내용을 채용 공고와 오퍼 커뮤니케이션에 반영하고, 후보자 문의가 예상되는 항목을 FAQ로 정리하세요.",
-      "subcategory": "제도 변화",
+      "title": "헬스스트림 리더십 변화 - 후속 조직개편과 직속 조직 이동 주시",
+      "body": "헬스스트림의 대표·임원급 리더십 변화가 확인됐습니다. 리더 이동은 후속 조직개편과 직속 조직의 연쇄 이동 가능성으로 이어질 수 있습니다. 원문 이슈: 헬스스트림 리더십 변화.",
+      "insight": "헬스스트림 리더십 변화는 팀 방향성, 의사결정 구조, 핵심 인재 유지에 영향을 줄 수 있습니다. 해당 리더 직속 조직을 별도로 추적하세요.",
+      "action": "헬스스트림의 리더 직속 조직, 전 소속 팀, 후임 체계 변화를 확인하고 핵심 실무 리더의 이동 가능성을 후보자 맵에 반영하세요.",
+      "contact_strategy": "헬스스트림의 리더 직속 조직, 전 소속 팀, 후임 체계 변화를 확인하고 핵심 실무 리더의 이동 가능성을 후보자 맵에 반영하세요.",
+      "subcategory": "리더 이탈",
       "tags": [
-        "HR NEWS",
-        "제도 변화",
-        "근로기준법 개정",
-        "score:63"
+        "리더 이탈",
+        "CTO",
+        "score:105",
+        "최근 검증 정보"
       ],
       "sources": [
         {
-          "name": "네이버뉴스",
-          "url": "https://n.news.naver.com/mnews/article/002/0002469591?sid=102",
+          "name": "데이터투자",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOaGJibmFhSDdjZW15WXJJc1cxcEI2Q19wazdUdll0V0VtQm11bFFiYkw5WlJXejYtbEdtdE9KZk5ybGNhWFpMNnVKbVRnWU9NdWJVbXBEOTJMOE9zRHZrTlcyRnhWcDF6ZTRTLTZhWUpQUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
           "level": "B",
           "verified": true,
           "verify_note": "HTTP 200",
           "http_status": 200,
-          "original_url": "https://n.news.naver.com/mnews/article/002/0002469591?sid=102"
+          "original_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOaGJibmFhSDdjZW15WXJJc1cxcEI2Q19wazdUdll0V0VtQm11bFFiYkw5WlJXejYtbEdtdE9KZk5ybGNhWFpMNnVKbVRnWU9NdWJVbXBEOTJMOE9zRHZrTlcyRnhWcDF6ZTRTLTZhWUpQUQ?oc=5"
         }
       ],
-      "raw_title": "'첫술 밥에 배부르겠냐'는 일하는사람법 찬성론자들에게"
+      "raw_title": "신임 CTO에 조 크리스토퍼 영입…기술 경영진 개편"
     }
   ]
 }
