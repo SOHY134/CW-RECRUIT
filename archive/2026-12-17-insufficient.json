@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-17",
+  "summary": "최소 표시 기준을 충족할 실제 URL 정보가 부족해 기존 대시보드 데이터를 유지했습니다.",
+  "contact_targets": [
+    "부실징후 기업 308곳",
+    "올해 부실징후 기업 308곳",
+    "헬스스트림"
+  ],
+  "items": [
+    {
+      "id": "20261217-5a5bc359a9",
+      "date": "2026-12-17",
+      "collected_date": "2026-12-17",
+      "time": "09:00",
+      "cat": "outflow",
+      "priority": true,
+      "urgency": "high",
+      "company": "부실징후 기업 308곳",
+      "signal": "인재 유출 가능성 · 구조조정",
+      "level": "B",
+      "title": "부실징후 기업 308곳 인력 조정 - 핵심 인재 이동 가능성 확대",
+      "body": "부실징후 기업 308곳에서 인력 조정 신호가 확인됐습니다. 해당 이슈는 재직자의 이직 탐색과 핵심 직군 이동 가능성으로 직접 이어질 수 있습니다. 원문 이슈: 부실징후 기업 308곳 인력 조정.",
+      "insight": "부실징후 기업 308곳의 인력 조정은 개발, PM, 운영, 영업 등 핵심 실무자의 시장 유입 가능성을 높입니다. 유사 업권 후보자 풀을 빠르게 갱신하세요.",
+      "action": "부실징후 기업 308곳 재직자와 최근 퇴직자를 직군별로 매핑하고, 리멤버·LinkedIn에서 핵심 실무자 중심으로 24~48시간 내 접촉 우선순위를 정하세요.",
+      "contact_strategy": "부실징후 기업 308곳 재직자와 최근 퇴직자를 직군별로 매핑하고, 리멤버·LinkedIn에서 핵심 실무자 중심으로 24~48시간 내 접촉 우선순위를 정하세요.",
+      "subcategory": "구조조정",
+      "tags": [
+        "인재 유출",
+        "구조조정",
+        "score:128"
+      ],
+      "sources": [
+        {
+          "name": "네이버뉴스",
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=646040",
+          "level": "B",
+          "verified": true,
+          "verify_note": "HTTP 200",
+          "http_status": 200,
+          "original_url": "https://www.seoulfn.com/news/articleView.html?idxno=646040"
+        }
+      ],
+      "raw_title": "대 기업 부실 급증"
+    },
+    {
+      "id": "20261216-b0a7df1781",
+      "date": "2026-12-16",
+      "collected_date": "2026-12-17",
+      "time": "12:03",
+      "cat": "outflow",
+      "priority": true,
+      "urgency": "high",
+      "company": "올해 부실징후 기업 308곳",
+      "signal": "인재 유출 가능성 · 회생절차",
+      "level": "B",
+      "title": "올해 부실징후 기업 308곳 경영 리스크 - 조직 안정성 저하와 인재 이탈 가능성 점검",
+      "body": "올해 부실징후 기업 308곳의 경영 리스크가 확인됐습니다. 재무·사업 안정성 저하는 핵심 인재의 이탈 검토와 조직 불안정으로 이어질 수 있습니다. 원문 이슈: 올해 부실징후 기업 308곳 경영 리스크.",
+      "insight": "올해 부실징후 기업 308곳의 경영 리스크는 단기적으로 핵심 인재의 외부 기회 탐색을 자극할 수 있습니다. 직군별 시장 유입 가능성을 선제적으로 확인하세요.",
+      "action": "올해 부실징후 기업 308곳의 개발, 커머스 운영, 영업, 재무·전략 직군을 우선 분류하고 이직 의향이 생길 가능성이 높은 후보자를 추적하세요.",
+      "contact_strategy": "올해 부실징후 기업 308곳의 개발, 커머스 운영, 영업, 재무·전략 직군을 우선 분류하고 이직 의향이 생길 가능성이 높은 후보자를 추적하세요.",
+      "subcategory": "인재 유출",
+      "tags": [
+        "인재 유출",
+        "회생절차",
+        "score:128"
+      ],
+      "sources": [
+        {
+          "name": "네이버뉴스",
+          "url": "https://n.news.naver.com/mnews/article/018/0006426293?sid=101",
+          "level": "B",
+          "verified": true,
+          "verify_note": "HTTP 200",
+          "http_status": 200,
+          "original_url": "https://n.news.naver.com/mnews/article/018/0006426293?sid=101"
+        }
+      ],
+      "raw_title": "전년비 39%↑…부동산업 ‘직격탄’"
+    },
+    {
+      "id": "20261211-ab871928f3",
+      "date": "2026-12-11",
+      "collected_date": "2026-12-17",
+      "time": "06:56",
+      "cat": "leader",
+      "priority": true,
+      "urgency": "mid",
+      "company": "헬스스트림",
+      "signal": "리더 이동 신호 · CTO",
+      "level": "B",
+      "title": "헬스스트림 리더십 변화 - 후속 조직개편과 직속 조직 이동 주시",
+      "body": "헬스스트림의 대표·임원급 리더십 변화가 확인됐습니다. 리더 이동은 후속 조직개편과 직속 조직의 연쇄 이동 가능성으로 이어질 수 있습니다. 원문 이슈: 헬스스트림 리더십 변화.",
+      "insight": "헬스스트림 리더십 변화는 팀 방향성, 의사결정 구조, 핵심 인재 유지에 영향을 줄 수 있습니다. 해당 리더 직속 조직을 별도로 추적하세요.",
+      "action": "헬스스트림의 리더 직속 조직, 전 소속 팀, 후임 체계 변화를 확인하고 핵심 실무 리더의 이동 가능성을 후보자 맵에 반영하세요.",
+      "contact_strategy": "헬스스트림의 리더 직속 조직, 전 소속 팀, 후임 체계 변화를 확인하고 핵심 실무 리더의 이동 가능성을 후보자 맵에 반영하세요.",
+      "subcategory": "리더 이탈",
+      "tags": [
+        "리더 이탈",
+        "CTO",
+        "score:100"
+      ],
+      "sources": [
+        {
+          "name": "데이터투자",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOaGJibmFhSDdjZW15WXJJc1cxcEI2Q19wazdUdll0V0VtQm11bFFiYkw5WlJXejYtbEdtdE9KZk5ybGNhWFpMNnVKbVRnWU9NdWJVbXBEOTJMOE9zRHZrTlcyRnhWcDF6ZTRTLTZhWUpQUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "level": "B",
+          "verified": true,
+          "verify_note": "HTTP 200",
+          "http_status": 200,
+          "original_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOaGJibmFhSDdjZW15WXJJc1cxcEI2Q19wazdUdll0V0VtQm11bFFiYkw5WlJXejYtbEdtdE9KZk5ybGNhWFpMNnVKbVRnWU9NdWJVbXBEOTJMOE9zRHZrTlcyRnhWcDF6ZTRTLTZhWUpQUQ?oc=5"
+        }
+      ],
+      "raw_title": "신임 CTO에 조 크리스토퍼 영입…기술 경영진 개편"
+    },
+    {
+      "id": "20261215-f4739ab2de",
+      "date": "2026-12-15",
+      "collected_date": "2026-12-17",
+      "time": "08:35",
+      "cat": "hiring",
+      "priority": false,
+      "urgency": "mid",
+      "company": "인핸스",
+      "signal": "공격적 채용 신호 · 경력직 채용",
+      "level": "B",
+      "title": "인핸스 채용 확대 - 동일 직군 후보자 확보 경쟁 심화",
+      "body": "인핸스의 채용 확대 움직임이 확인됐습니다. 이는 동일 직군 후보자 풀에서 제안 경쟁과 응답 속도 경쟁이 커질 수 있음을 뜻합니다. 원문 이슈: 인핸스 채용 확대.",
+      "insight": "인핸스의 공격적 채용은 후보자의 기대 보상과 선택지를 넓힐 수 있습니다. 우리 채용 포지션과 겹치는 직군을 먼저 확인하세요.",
+      "action": "인핸스 채용 직군과 우리 포지션의 겹침을 확인하고, JD·보상·제안 메시지·컨택 속도를 경쟁 기준으로 재점검하세요.",
+      "contact_strategy": "인핸스 채용 직군과 우리 포지션의 겹침을 확인하고, JD·보상·제안 메시지·컨택 속도를 경쟁 기준으로 재점검하세요.",
+      "subcategory": "채용 확대",
+      "tags": [
+        "채용 확대",
+        "경력직 채용",
+        "score:75"
+      ],
+      "sources": [
+        {
+          "name": "네이버뉴스",
+          "url": "https://www.venturesquare.net/1137177/",
+          "level": "B",
+          "verified": true,
+          "verify_note": "HTTP 200",
+          "http_status": 200,
+          "original_url": "https://www.venturesquare.net/1137177/"
+        }
+      ],
+      "raw_title": "AI 기술과 산업 현장 잇는 FDE 인재 확보…1차 면접 참여자에 5..."
+    }
+  ]
+}
