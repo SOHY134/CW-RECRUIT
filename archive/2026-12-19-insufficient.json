@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-19",
+  "summary": "최소 표시 기준을 충족할 실제 URL 정보가 부족해 기존 대시보드 데이터를 유지했습니다.",
+  "contact_targets": [
+    "부실징후 기업 308곳",
+    "올해 부실징후 기업 308곳",
+    "한미약품"
+  ],
+  "items": [
+    {
+      "id": "20261217-5a5bc359a9",
+      "date": "2026-12-17",
+      "collected_date": "2026-12-19",
+      "time": "09:00",
+      "cat": "outflow",
+      "priority": true,
+      "urgency": "high",
+      "company": "부실징후 기업 308곳",
+      "signal": "인재 유출 가능성 · 구조조정",
+      "level": "B",
+      "title": "부실징후 기업 308곳 인력 조정 - 핵심 인재 이동 가능성 확대",
+      "body": "부실징후 기업 308곳에서 인력 조정 신호가 확인됐습니다. 해당 이슈는 재직자의 이직 탐색과 핵심 직군 이동 가능성으로 직접 이어질 수 있습니다. 원문 이슈: 부실징후 기업 308곳 인력 조정.",
+      "insight": "부실징후 기업 308곳의 인력 조정은 개발, PM, 운영, 영업 등 핵심 실무자의 시장 유입 가능성을 높입니다. 유사 업권 후보자 풀을 빠르게 갱신하세요.",
+      "action": "부실징후 기업 308곳 재직자와 최근 퇴직자를 직군별로 매핑하고, 리멤버·LinkedIn에서 핵심 실무자 중심으로 24~48시간 내 접촉 우선순위를 정하세요.",
+      "contact_strategy": "부실징후 기업 308곳 재직자와 최근 퇴직자를 직군별로 매핑하고, 리멤버·LinkedIn에서 핵심 실무자 중심으로 24~48시간 내 접촉 우선순위를 정하세요.",
+      "subcategory": "구조조정",
+      "tags": [
+        "인재 유출",
+        "구조조정",
+        "score:123"
+      ],
+      "sources": [
+        {
+          "name": "네이버뉴스",
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=646040",
+          "level": "B",
+          "verified": true,
+          "verify_note": "HTTP 200",
+          "http_status": 200,
+          "original_url": "https://www.seoulfn.com/news/articleView.html?idxno=646040"
+        }
+      ],
+      "raw_title": "대 기업 부실 급증"
+    },
+    {
+      "id": "20261216-b0a7df1781",
+      "date": "2026-12-16",
+      "collected_date": "2026-12-19",
+      "time": "12:03",
+      "cat": "outflow",
+      "priority": true,
+      "urgency": "high",
+      "company": "올해 부실징후 기업 308곳",
+      "signal": "인재 유출 가능성 · 회생절차",
+      "level": "B",
+      "title": "올해 부실징후 기업 308곳 경영 리스크 - 조직 안정성 저하와 인재 이탈 가능성 점검",
+      "body": "올해 부실징후 기업 308곳의 경영 리스크가 확인됐습니다. 재무·사업 안정성 저하는 핵심 인재의 이탈 검토와 조직 불안정으로 이어질 수 있습니다. 원문 이슈: 올해 부실징후 기업 308곳 경영 리스크.",
+      "insight": "올해 부실징후 기업 308곳의 경영 리스크는 단기적으로 핵심 인재의 외부 기회 탐색을 자극할 수 있습니다. 직군별 시장 유입 가능성을 선제적으로 확인하세요.",
+      "action": "올해 부실징후 기업 308곳의 개발, 커머스 운영, 영업, 재무·전략 직군을 우선 분류하고 이직 의향이 생길 가능성이 높은 후보자를 추적하세요.",
+      "contact_strategy": "올해 부실징후 기업 308곳의 개발, 커머스 운영, 영업, 재무·전략 직군을 우선 분류하고 이직 의향이 생길 가능성이 높은 후보자를 추적하세요.",
+      "subcategory": "인재 유출",
+      "tags": [
+        "인재 유출",
+        "회생절차",
+        "score:123"
+      ],
+      "sources": [
+        {
+          "name": "네이버뉴스",
+          "url": "https://n.news.naver.com/mnews/article/018/0006426293?sid=101",
+          "level": "B",
+          "verified": true,
+          "verify_note": "HTTP 200",
+          "http_status": 200,
+          "original_url": "https://n.news.naver.com/mnews/article/018/0006426293?sid=101"
+        }
+      ],
+      "raw_title": "전년비 39%↑…부동산업 ‘직격탄’"
+    },
+    {
+      "id": "20261218-558d6f8ceb",
+      "date": "2026-12-18",
+      "collected_date": "2026-12-19",
+      "time": "04:24",
+      "cat": "leader",
+      "priority": true,
+      "urgency": "low",
+      "company": "한미약품",
+      "signal": "리더 이동 신호 · 선임",
+      "level": "B",
+      "title": "한미약품 리더십 변화 - 후속 조직개편과 직속 조직 이동 주시",
+      "body": "한미약품의 대표·임원급 리더십 변화가 확인됐습니다. 리더 이동은 후속 조직개편과 직속 조직의 연쇄 이동 가능성으로 이어질 수 있습니다. 원문 이슈: 한미약품 리더십 변화.",
+      "insight": "한미약품 리더십 변화는 팀 방향성, 의사결정 구조, 핵심 인재 유지에 영향을 줄 수 있습니다. 해당 리더 직속 조직을 별도로 추적하세요.",
+      "action": "한미약품의 리더 직속 조직, 전 소속 팀, 후임 체계 변화를 확인하고 핵심 실무 리더의 이동 가능성을 후보자 맵에 반영하세요.",
+      "contact_strategy": "한미약품의 리더 직속 조직, 전 소속 팀, 후임 체계 변화를 확인하고 핵심 실무 리더의 이동 가능성을 후보자 맵에 반영하세요.",
+      "subcategory": "리더 이탈",
+      "tags": [
+        "리더 이탈",
+        "선임",
+        "score:102"
+      ],
+      "sources": [
+        {
+          "name": "더파마뉴스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qdW1aZXQxMFp1ZFhMcWIxZFhRLUNra3AxTmg0RE9kWS1saUVaN05VdjdXcVZOSUxKSm0yQXlxZm91VW1ndy05Q2t2akpUeUkwRWFhMTRNVkdvNmhEeWhzUmNqMGV1Q08tODlUUnVkNUcyakZ6b2FSbg?oc=5&hl=en-US&gl=US&ceid=US:en",
+          "level": "B",
+          "verified": true,
+          "verify_note": "HTTP 200",
+          "http_status": 200,
+          "original_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qdW1aZXQxMFp1ZFhMcWIxZFhRLUNra3AxTmg0RE9kWS1saUVaN05VdjdXcVZOSUxKSm0yQXlxZm91VW1ndy05Q2t2akpUeUkwRWFhMTRNVkdvNmhEeWhzUmNqMGV1Q08tODlUUnVkNUcyakZ6b2FSbg?oc=5"
+        }
+      ],
+      "raw_title": "R&D 전문가 최인영 부사장 단독 대표 선임"
+    }
+  ]
+}
